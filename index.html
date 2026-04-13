@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галимов Т.А. | Ведущий специалист по защите информации</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding-bottom: 50px;
+        }
+
+        /* Стили навигации */
+        .nav_bar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            margin-bottom: 40px;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav_logo {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 50px;
+            width: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .nav_logo:hover {
+            transform: rotate(5deg) scale(1.05);
+        }
+
+        .nav_text {
+            font-size: 28px;
+            font-weight: bold;
+            text-align: right;
+            line-height: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Основной контент */
+        .main-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s ease;
+        }
+
+        .main-card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            line-height: 1.5;
+            color: #2d3748;
+            text-align: justify;
+            font-weight: 500;
+            border-left: 5px solid #667eea;
+            padding-left: 20px;
+        }
+
+        /* Фото и карточка */
+        .photo-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .my_photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+            margin: 0 auto;
+        }
+
+        .my_photo:hover {
+            transform: scale(1.05);
+        }
+
+        .title_photo {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: white;
+            margin-top: 15px;
+            margin-bottom: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .badge-info {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .nav_text {
+                font-size: 20px;
+            }
+            
+            h2 {
+                font-size: 1.2rem;
+                margin-bottom: 20px;
+            }
+            
+            .main-card {
+                padding: 20px;
+            }
+            
+            .my_photo {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+        /* Анимация появления */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .container {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Кнопка-цитата */
+        .quote-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .quote-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container nav_bar">
+        <div class="row align-items-center">
+            <div class="col-3">
+                <div class="nav_logo">
+                    <i class="bi bi-shield-lock"></i>
+                </div>
+            </div>
+            <div class="col-9">
+                <div class="nav_text">Информация обо мне!</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mb-4">
+                <div class="main-card">
+                    <h2>
+                        <i class="bi bi-person-badge" style="color: #667eea; margin-right: 10px;"></i>
+                        Галимов Тимур, Ведущий специалист по защите B плента!<br><br>
+                        <i class="bi bi-megaphone" style="color: #764ba2; margin-right: 10px;"></i>
+                        Дайте мне средства массовой информации, и я из любого народа сделаю хитрых люркеров!<br><br>
+                        <i class="bi bi-chat-quote" style="color: #667eea; margin-right: 10px;"></i>
+                        Народ без религии - это как ксер без инпутлага.<br><br>
+                        <i class="bi bi-stars" style="color: #764ba2; margin-right: 10px;"></i>
+                        Я пришел в этот мир не для того, чтобы ничего не делать, а для того, чтобы сделать из вас праймовых тимспирит!
+                    </h2>
+                    <button class="quote-btn" onclick="alert('«Сделаем из вас киберспортсменов!» — Галимов Т.А.')">
+                        <i class="bi bi-lightbulb"></i> Цитата дня
+                    </button>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="photo-card">
+                    <img src="https://sun9-11.userapi.com/s/v1/ig2/2a6FGNG__FivwsDl0ZybPYoD9Y0HjsquVRo3CdhNxFXN3RDsXgTkUsfnQeswGbEJ3HAV2whlA7l6q5FX_uLT_M7Y.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1620x2160&from=bu&cs=1280x0" 
+                         alt="Галимов Т.А." 
+                         class="my_photo"
+                         onerror="this.onerror=null; this.src='https://via.placeholder.com/200x200?text=Фото+Галимова';">
+                    <p class="title_photo">Галимов Т.А.</p>
+                    <div class="badge-info">
+                        <i class="bi bi-shield-check"></i> Ведущий специалист
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
