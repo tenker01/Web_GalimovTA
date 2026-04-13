@@ -1,0 +1,21 @@
+# Зависимости
+node_modules/
+vendor/
+
+# Логи
+*.log
+npm-debug.log*
+
+# Файлы окружения
+.env
+.env.local
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
